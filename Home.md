@@ -1,0 +1,11 @@
+Welcome to the Squadron wiki!
+
+we are building a application where we are giving a user the cost he can save by harvesting the rain water fallen over his roof . 
+
+we are calculating the rain fall over his roof by considering the amount of rainfall in the area of user house by conidering Zip Code . 
+
+More details about the calculations are present in the below issue 
+
+https://github.com/airavata-courses/Squadron/issues/4
+
+we are displaying all the  results for  all the user inputs. 
