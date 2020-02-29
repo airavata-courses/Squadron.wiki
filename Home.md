@@ -12,4 +12,4 @@ we are displaying all the  results for  all the user inputs.
 
 The Micro-services are implemented as per the architecture mentioned below .
 
-![Architecture ](74495966-45a09400-4eff-11ea-8556-52300ba422cb-2.png)
+![Architecture ](https://user-images.githubusercontent.com/5948157/74495966-45a09400-4eff-11ea-8556-52300ba422cb.png)
