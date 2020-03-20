@@ -2,6 +2,7 @@ Welcome to the Squadron wiki!
 
 Following tasks have been accomplished as part of Assignment 2:
  
+* Unit test cases for all the microservices
 * Containerization of all microservices
 * Setting up CI/CD pipeline using Jenkins (http://149.165.171.122:32323/job/Squadron/job/develop/) Username: admin Password: admin
 * Setting up of Kubernetes cluster on Jetstream VMs.
