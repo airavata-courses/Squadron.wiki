@@ -1,8 +1,15 @@
 Welcome to the Squadron wiki!
 
-we are building a application where we are giving a user the cost he can save by harvesting the rain water fallen over his roof . 
+Following tasks have been accomplished as part of Assignment 2:
+ 
+* Containerization of all microservices
+* Setting up CI/CD pipeline using Jenkins (http://149.165.171.122:32323/job/Squadron/job/develop/) Username: admin Password: admin
+* Setting up of Kubernetes cluster on Jetstream VMs.
+* Load testing using Jmeter
 
-we are calculating the rain fall over his roof by considering the amount of rainfall in the area of user house by conidering Zip Code . 
+We are building a application where we are giving a user the cost he can save by harvesting the rain water fallen over his roof . 
+
+We are calculating the rain fall over his roof by considering the amount of rainfall in the area of user house by conidering Zip Code . 
 
 More details about the calculations are present in the below issue 
 
