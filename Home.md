@@ -1,4 +1,6 @@
-Welcome to the Squadron wiki!
+# Welcome to the Squadron wiki!
+
+## Assignment 2
 
 Following tasks have been accomplished as part of Assignment 2:
  
@@ -8,6 +10,16 @@ Following tasks have been accomplished as part of Assignment 2:
 * Setting up of Kubernetes cluster on Jetstream VMs.
 * Load testing using Jmeter
 
+### Kubernetes clusters
+
+We have 1 master node and 3 worker nodes.
+
+* **Master** 149.165.171.122     user=ubuntu
+* **Worker1** 149.165.171.136    user=ubuntu
+* **Worker2** 149.165.171.121    user=ubuntu
+* **Worker3** 149.165.169.55     user=ubuntu
+
+## Assignment 1
 We are building a application where we are giving a user the cost he can save by harvesting the rain water fallen over his roof . 
 
 We are calculating the rain fall over his roof by considering the amount of rainfall in the area of user house by conidering Zip Code . 
