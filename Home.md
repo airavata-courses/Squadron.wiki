@@ -9,6 +9,7 @@ Following tasks have been accomplished as part of Assignment 2:
 * Setting up Jetstream infrastructure using Terraform
 * Setting up of Kubernetes cluster on Jetstream VMs using Ansible scripts
 * Setting up CI/CD pipeline using Jenkins (http://149.165.171.122:32323/job/Squadron/job/develop/) Username: admin Password: admin
+* Setting up of persistent storage for user management and session management services using kubernetes persistent volume and persistent volume claims. 
 * Load testing using Jmeter
 
 ### Kubernetes clusters
