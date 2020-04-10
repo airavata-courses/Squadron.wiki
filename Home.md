@@ -9,6 +9,14 @@ In our current implementation we are using L4 Round Robin Load Balancing using k
 In this assignment we aim to make our application more resilient by using service mesh features such as retries and timeouts, circuit breakers, health checks and outlier Detection. 
 
 
+### Security 
+
+Currently in our application , any service can communicate with any other service ,There needs to be a security strategy on who can community with whom among the services. 
+
+There is no end to end encryption for communication between services . The Communication can be automatically encrypted with mTLS using service mesh features for issuing and managing the certificates. 
+
+
+
 ## Assignment 2
 
 Following tasks have been accomplished as part of Assignment 2:
