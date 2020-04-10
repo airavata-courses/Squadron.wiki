@@ -1,5 +1,14 @@
 # Welcome to the Squadron wiki!
 
+## Assignment 3
+
+### Load balancing
+In our current implementation we are using L4 Round Robin Load Balancing using kube-proxy. Any request to our backend pods is routed to kube-proxy which forwards it to one of the available pod in a round robin fashion. This is the default in the kubernetes cluster. In this assignment we plan to use the load balancing capability offered by a service mesh technology to route traffic across the network based on latency and variable load on the backend pods.
+
+### Fault Tolerance
+In this assignment we aim to make our application more resilient by using service mesh features such as retries and timeouts, circuit breakers, health checks and outlier Detection. 
+
+
 ## Assignment 2
 
 Following tasks have been accomplished as part of Assignment 2:
