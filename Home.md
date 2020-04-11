@@ -2,8 +2,24 @@
 
 ## Assignment 3
 
-Fir this project, we will explore the service mesh technologies and implement it for our weather app. 
+### Problem statement
+How secure are Service Mesh technologies? Can they stop things like Byzantine failures?  
 
+### Proposed solution
+We will implement Istio service mesh and explore its capabilities in our application as our application has many aspects of security and  it is not very secure. 
+
+### Implementation plan
+We will try to address the following security challenges. 
+1. The communication between micro-services is not secure,
+2. the api calls to the micro-services is not secure. 
+3. In addition, our application is deployed on http instead of https. 
+
+### Communication links
+
+
+
+### Stretch goals
+These are some other things that we would be interested to explore, if we are left with more time. 
 ### Load balancing
 In our current implementation we are using L4 Round Robin Load Balancing using kube-proxy. Any request to our backend pods is routed to kube-proxy which forwards it to one of the available pod in a round robin fashion. This is the default in the kubernetes cluster. In this assignment we plan to use the load balancing capability offered by a service mesh technology to route traffic across the network based on latency and variable load on the backend pods.
 
