@@ -14,8 +14,6 @@ We will try to address the following security challenges.
 2. the api calls to the micro-services is not secure. 
 3. In addition, our application is deployed on http instead of https. 
 
-### Communication links
-
 
 
 ### Stretch goals
