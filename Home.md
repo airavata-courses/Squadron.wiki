@@ -2,6 +2,8 @@
 
 ## Assignment 3
 
+Fir this project, we will explore the service mesh technologies and implement it for our weather app. 
+
 ### Load balancing
 In our current implementation we are using L4 Round Robin Load Balancing using kube-proxy. Any request to our backend pods is routed to kube-proxy which forwards it to one of the available pod in a round robin fashion. This is the default in the kubernetes cluster. In this assignment we plan to use the load balancing capability offered by a service mesh technology to route traffic across the network based on latency and variable load on the backend pods.
 
