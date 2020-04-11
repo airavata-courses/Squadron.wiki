@@ -15,7 +15,9 @@ Currently in our application , any service can communicate with any other servic
 
 There is no end to end encryption for communication between services . The Communication can be automatically encrypted with mTLS using service mesh features for issuing and managing the certificates. 
 
-
+### Observability
+Use a service mesh to to troubleshoot, maintain, and optimize our application. As the current method of debugging is quite slow and ineffective. We have to go into all the pods and check their logs, and if we imaging many replicas it will become hard to figure out which pod should be checked. 
+(Istio example)[https://istio.io/docs/concepts/observability/]
 
 ## Assignment 2
 
