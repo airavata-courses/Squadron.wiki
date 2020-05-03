@@ -14,7 +14,7 @@ The following are the issues with Airavata-MFT currently
 
 ## Proposed Solutions: 
 
-* We plan to solve the deployment issues using docker and 
+* We plan to solve the deployment issues using docker and Scalability issue with Kubernetes   
 
 
 
