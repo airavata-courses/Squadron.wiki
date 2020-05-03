@@ -14,7 +14,17 @@ The following are the issues with Airavata-MFT currently
 
 ## Proposed Solutions: 
 
-* We plan to solve the deployment issues using docker and Scalability issue with Kubernetes   
+* We plan to solve the deployment issues using docker, Scalability issues with Kubernetes, and Implement strategies like blue-green deployment using a service mesh platform like Istio. 
+
+* We plan to use envoy proxy for securing the communication between services 
+
+## Problem statement development : 
+
+* 
+
+*
+https://lists.apache.org/list.html?dev@airavata.apache.org:lte=1M:shivam
+
 
 
 
