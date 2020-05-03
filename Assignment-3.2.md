@@ -22,8 +22,7 @@ The following are the issues with Airavata-MFT currently
 
 * https://lists.apache.org/list.html?dev@airavata.apache.org:lte=1M:akhil
 
-*
-https://lists.apache.org/list.html?dev@airavata.apache.org:lte=1M:shivam
+*https://lists.apache.org/list.html?dev@airavata.apache.org:lte=1M:shivam
 
 
 
