@@ -6,11 +6,11 @@ The following are the issues with Airavata-MFT currently
 
 2. **Scalability**: Currently the services are not scalable with the increase of traffic to the application 
 
-2. **Secure Communication**: In the current version of Airavata-MFT, the communication between services is not secure. 
+3. **Secure Communication**: In the current version of Airavata-MFT, communication between services is not secure. 
 
-3. **Upgrade**: It is not possible to upgrade the version of MFT easily MFT while in the deployment 
+4. **Upgrade**: It is not possible to upgrade the version of MFT easily MFT while in the deployment 
 
-4. **Observability**: Currently it is not easy to troubleshoot and maintain MFT and track the flow of requests from one service to another service 
+5. **Observability**: Currently it is not easy to troubleshoot and maintain MFT and track the flow of requests from one service to another service 
 
 ## Proposed Solutions: 
 
@@ -22,7 +22,9 @@ The following are the issues with Airavata-MFT currently
 
 * https://lists.apache.org/list.html?dev@airavata.apache.org:lte=1M:akhil
 
-*https://lists.apache.org/list.html?dev@airavata.apache.org:lte=1M:shivam
+* https://lists.apache.org/list.html?dev@airavata.apache.org:lte=1M:shivam
+
+
 
 
 
