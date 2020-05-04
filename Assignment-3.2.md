@@ -3,8 +3,10 @@
 Address following issues with Airavata-MFT:
 
 1. **Deployment**: 
-Problems:- 
-* To deploy MFT consul needs to be instaled in the system,
+
+* Problems:- 
+  * To deploy MFT consul needs to be installed in the system,
+
 
 The services are not easily deployable in all the systems due to the use of different versions of dependencies in different systems.
 
