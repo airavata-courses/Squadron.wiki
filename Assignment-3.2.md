@@ -94,6 +94,10 @@ Service-mesh is the way to go for future and we see them playing  an important r
 
 ## Team Member Contributions:
 Akhil:
+* Execution flow study of MFT
+* Analyzed and Executed  Multiple ways of running MFT and building Docker Images with respect to MFT execution flow 
+* Containerized Services with docker 
+ 
 
 Aarushi:
 * Setting up docker environment and resolving the networking issues related to service-service communication. 
