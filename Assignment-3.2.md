@@ -45,5 +45,9 @@ The following repository is the working repository of our project
 * https://github.com/shivamriky/airavata-mft 
 
 
+## Conclusions and Outcomes: 
 
+What did you conclude based on your evaluations? How do you objectively substantiate your conclusions?  Negative conclusions are acceptable if properly substantiated.
 
+We would like to conclude that Service-Mesh technologies are definitely very helpful in a complex micro-service architecture. Even without touching a single line of code in Airavata-MFT, we were able to secure the communication between all the micro-services using mTLS, provide UIs and reports for debugging micro-services, provide easy access to logs and enable request-tracing, enable Prometheus and grafana for workload information, and enable blue-green deployments for some of the micro-services. 
+Service-mesh is the way to go for future and we see them playing  an important role in the micro-service architecture. 
