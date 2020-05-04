@@ -37,19 +37,18 @@ Moreover, we faced some connectivity issues in MFT deployment, like when the con
 
 * https://lists.apache.org/list.html?dev@airavata.apache.org:lte=1M:shivam
 
-## Methodology
 
 ## Methodology
 
 Our goal for this project was to containerize each microservice in MFT, deploy them using Kubernetes and explore the capabilities of Istio for security and observability. We started by investigating and understanding MFT code base to identify different services within the project and how these services interact/communicate with each other.
 We identified that consul is being used for service discovery, distributed key value store and as a communication mechanism between Controller, Agent and Api service. 
 Finally, we containerized the MFT micro-services in the following docker images/pods:
-     *   API service - Used by clients for submitting/fetching requests
-     *   Controller - Communicates with Consul for kvs, accepts live agents
-     *   Resource service - Fetching details of the resources(files) that need to be transferred
-     *   Secret service - Storing/Fetching the credentials for different services
-     *   Agent - Manages the transfer of files, connections with external services
-     *   Consul - Used for communication between different services, using a key-value pair system (something similar to Kafka).
+* API service: Used by clients for submitting/fetching requests
+* Controller: Communicates with Consul for kvs, accepts live agents
+* Resource service: Fetching details of the resources(files) that need to be transferred
+* Secret service: Storing/Fetching the credentials for different services
+* Agent: Manages the transfer of files, connections with external services
+* Consul: Used for communication between different services, using a key-value pair system (something similar to Kafka).
 
 After testing the docker containers locally we decided to deploy the application on a Jetstream server. For this task, we decided to use Kubernetes for container orchestration. 
 Once the application was successfully deployed, on a Jetstream instance we started exploring the capabilities of Istio that would be useful for the project. After discussing with Professor Suresh, we decided to focus on enabling server-server authorization between MFT microservices and blue green deployment for MFT.
