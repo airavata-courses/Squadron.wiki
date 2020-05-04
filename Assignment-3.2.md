@@ -57,6 +57,7 @@ Once the application was successfully deployed, on a Jetstream instance we start
 The following repository is the working repository of our project
 
 * https://github.com/shivamriky/airavata-mft 
+* Checkout merge_dockerize branch
 
 Every individual in our team had different roles, and we started by containerizing the Airavata-MFT micro-services, after discussing our approach with Dimuthu and Airavata developer community. 
 
@@ -111,3 +112,12 @@ https://github.com/shivamriky/airavata-mft/commit/7c87f4eaf85586915d39b7257fd426
 https://github.com/shivamriky/airavata-mft/commit/64f0681fe75d2e6f4c1a6c60fe24842514c59298
 
 Shivam: 
+* Setting up of Kubernetes environment and setting up Istio with Kiali, Grafana in the kubernetes cluster
+* Enforcing mTLS authorization policies, and dockerizing consul service.
+* Debugging and testing MFT services for blue-green deployment
+
+Commits:
+https://github.com/shivamriky/airavata-mft/commit/02143d20288291878d6d3be2b8293bf5b1e55ed8
+https://github.com/shivamriky/airavata-mft/commit/64daf1fc50d5a22f2cea69190daca085b97c1da7
+https://github.com/shivamriky/airavata-mft/commit/9d7feabc868f19789f3f714ba6480787a81aa12a
+https://github.com/shivamriky/airavata-mft/commit/b5daacc78ba7138884a09deebbdce99862e95162
