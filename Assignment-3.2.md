@@ -1,5 +1,5 @@
 ## CODE
-   https:  github.com shivamriky airavata mft tree merge_dockerize
+https://github.com/shivamriky/airavata-mft/tree/merge_dockerize
 
 ## **Final Problem Statement**
 
