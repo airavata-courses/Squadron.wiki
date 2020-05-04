@@ -1,8 +1,12 @@
 ## **Final Problem Statement**
 
-The following are the issues with Airavata-MFT currently 
+Address following issues with Airavata-MFT:
 
-1. **Deployment:**:  the services are not easily deployable in all the systems due to the use of different versions of dependencies in different systems.  
+1. **Deployment**: 
+Problems:- 
+* * To deploy MFT consul needs to be instaled in the system,
+
+The services are not easily deployable in all the systems due to the use of different versions of dependencies in different systems.
 
 2. **Scalability**: Currently the services are not scalable with the increase of traffic to the application 
 
