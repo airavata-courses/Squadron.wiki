@@ -96,7 +96,7 @@ Service-mesh is the way to go for future and we see them playing  an important r
 Akhil:
 * Execution flow study of MFT
 * Analyzed and Executed  Multiple ways of running MFT and building Docker Images with respect to MFT execution flow 
-* Containerized Services with docker 
+* Containerized Services with docker and resolved issues 
  
 
 Aarushi:
