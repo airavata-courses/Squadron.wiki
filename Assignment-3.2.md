@@ -101,7 +101,7 @@ Service-mesh is the way to go for future and we see them playing  an important r
 Akhil:
 * Execution flow study of MFT
 * Analyzed and Executed  Multiple ways of running MFT and building Docker Images with respect to MFT execution flow ,Communication of services and Tested them 
-* Finalized a better of Building Container images and Containerized Services with docker and resolved issues 
+* Finalized a better way of Building Container images and Containerized Services with docker and resolved issues 
 
 https://github.com/shivamriky/airavata-mft/blob/1bd9876804dcebfea20b9b6cbf0e1353de6051c9/controller/Dockerfile
 https://github.com/shivamriky/airavata-mft/commit/1bd9876804dcebfea20b9b6cbf0e1353de6051c9
