@@ -44,6 +44,9 @@ The following repository is the working repository of our project
 
 * https://github.com/shivamriky/airavata-mft 
 
+Every individual in our team had different roles, and we started by containerizing the Airavata-MFT micro-services, after discussing our approach with Dimuthu and Airavata developer community. 
+
+Next we deployed the application in kubernetes after enabling Istio side-cars. Once Istio side-cars were injected in our running pods, we worked on blue-green deployments using Istio Virtual-services, and enabling authentication between micro-services using Istio Policies. 
 
 ## Evaluations
 We have evaluated our problem using Istio's different dashboards:
