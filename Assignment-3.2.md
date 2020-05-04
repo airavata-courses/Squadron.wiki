@@ -100,4 +100,10 @@ Aarushi:
 * Deployment of services and pods using Kubernetes on Jetstream.
 * Enabling blue green deployment of the services and traffic routing.
 
+Commits:
+https://github.com/shivamriky/airavata-mft/commit/9811384a9b6d1f41ac1b67bf712d104b8d0d3c5
+https://github.com/shivamriky/airavata-mft/commit/7023ea378b90eaad5a487ae03e839816a8e9d5da
+https://github.com/shivamriky/airavata-mft/commit/7c87f4eaf85586915d39b7257fd42656bb3a3dad
+https://github.com/shivamriky/airavata-mft/commit/64f0681fe75d2e6f4c1a6c60fe24842514c59298
+
 Shivam: 
