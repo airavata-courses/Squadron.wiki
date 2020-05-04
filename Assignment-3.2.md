@@ -16,6 +16,10 @@ Address following issues/problems with Airavata-MFT:
 
 6. **Security**: Since MFT is composed of different micro-services, and these micro-services can be deployed in different nodes within a network. This exposes our deployment to man-in-middle security attacks, since the the traffic between different micro-services is not encrypted. 
 
+## Differences from Initial Problem Statement
+Earlier we had proposed to implement our weather application using MFT, but after discussion with Professor Suresh we have decide to deploy Airavata-MFT in a service-mesh. 
+One key thing that we were not able to achieve in our system is Fault-tolerance because in the beginning of the project we had to spent a considerable amount of time to dockerize all the Airavata-MFT micro-services, and deploy them in kubernetes. In addition, Jetstream cloud does not provide a load-balancer, therefore, default 'Ingress-gateway' settings of Istio do not work on it. We spent a couple of days, trying to find a way around this problem. 
+Moreover, we faced some connectivity issues in MFT deployment, like when the consul service is redeployed, the agent is not able to connect to it unless it is restarted. 
 
 ## Proposed Solutions: 
 
