@@ -97,10 +97,19 @@ We would like to conclude that Service-Mesh technologies are definitely very hel
 Service-mesh is the way to go for future and we see them playing  an important role in the micro-service architecture. 
 
 ## Team Member Contributions:
+
 Akhil:
 * Execution flow study of MFT
-* Analyzed and Executed  Multiple ways of running MFT and building Docker Images with respect to MFT execution flow 
-* Containerized Services with docker and resolved issues 
+* Analyzed and Executed  Multiple ways of running MFT and building Docker Images with respect to MFT execution flow ,Communication of services and Tested them 
+* Finalized a better of Building Container images and Containerized Services with docker and resolved issues 
+
+https://github.com/shivamriky/airavata-mft/blob/1bd9876804dcebfea20b9b6cbf0e1353de6051c9/controller/Dockerfile
+https://github.com/shivamriky/airavata-mft/commit/1bd9876804dcebfea20b9b6cbf0e1353de6051c9
+https://github.com/shivamriky/airavata-mft/blob/merge_dockerize/api/service/Dockerfile
+https://github.com/shivamriky/airavata-mft/blob/merge_dockerize/services/secret-service/server/Dockerfile
+https://github.com/shivamriky/airavata-mft/commit/5bf802c833ceefa4398dc6561bca97e5905e8a7c
+https://github.com/shivamriky/airavata-mft/commit/2fcf1d96c2aec658fc6bdfdeb6bd86b2a1e1dd19
+
  
 
 Aarushi:
