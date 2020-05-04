@@ -37,7 +37,8 @@ Moreover, we faced some connectivity issues in MFT deployment, like when the con
 
 * https://lists.apache.org/list.html?dev@airavata.apache.org:lte=1M:shivam
 
-
+## Methodology
+Our goal for this project was to containerize each microservice in MFT, deploy them using Kubernetes and explore the capabilities of Istio for security and observability. We started by investigating and understanding MFT code base to identify different services within the project and how these services interact/communicate with each other. We identified 4 standalone components: Api service, Controller, Agent, Secret Service, Resource Service. We identified that consul is being used for service discovery, distributed key value store and as a communication mechanism between Controller, Agent and Api service. After testing the docker containers locally we decided to deploy the application on a Jetstream server. For this task we decided to use Kubernetes for container orchestration. Once the application was successfully deployed on a Jetstream instance we started exploring the capabilities of Istio that would be useful for the project. After discussing with Professor Suresh we decided to focus on enabling server-server authorization between MFT microservices and blue green deployment for MFT.
 
 ## Implementation : 
 The following repository is the working repository of our project
